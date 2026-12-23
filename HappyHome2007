@@ -434,4 +434,5 @@ local PARTS_DATA = {
 	{name="Smooth Block Model", class="Part", pos=Vector3.new(-76.000,31.800,-52.000), rot=Vector3.new(0.00,180.00,0.00), size=Vector3.new(12.000,1.200,6.000), color=Color3.fromRGB(196,40,28), mat=Enum.Material.Plastic, trans=0.00},
 	{name="Smooth Block Model", class="Part", pos=Vector3.new(-109.000,16.800,-54.000), rot=Vector3.new(0.00,90.00,0.00), size=Vector3.new(6.000,2.400,2.000), color=Color3.fromRGB(215,197,154), mat=Enum.Material.Plastic, trans=0.00},
 	{name="Smooth Block Model", class="Part", pos=Vector3.new(-88.000,27.000,-60.000), rot=Vector3.new(0.00,180.00,0.00), size=Vector3.new(12.000,1.200,6.000), color=Color3.fromRGB(196,40,28), mat=Enum.Material.Plastic, trans=0.00}
-	return PARTS_DATA
+}
+return PARTS_DATA
